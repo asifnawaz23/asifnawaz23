@@ -26,62 +26,44 @@
       <path d="M84 115L114 130L84 145L54 130Z" fill="#5EE7FF" fill-opacity="0.95"/>
       <path d="M84 145V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="84" y="104" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">81.9%</text>
-    <text x="84" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">PYTHON</text>
-    <ellipse cx="187.33333333333331" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
+    <text x="84" y="104" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">63.8%</text>
+    <text x="84" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">TYPESCRIPT</text>
+    <ellipse cx="234" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:0.28s">
-      <path d="M157.33333333333331 271.69828269371226L187.33333333333331 286.69828269371226L187.33333333333331 315L157.33333333333331 300Z" fill="#9B8CFF" fill-opacity="0.42"/>
-      <path d="M217.33333333333331 271.69828269371226L187.33333333333331 286.69828269371226L187.33333333333331 315L217.33333333333331 300Z" fill="#9B8CFF" fill-opacity="0.22"/>
-      <path d="M187.33333333333331 256.69828269371226L217.33333333333331 271.69828269371226L187.33333333333331 286.69828269371226L157.33333333333331 271.69828269371226Z" fill="#9B8CFF" fill-opacity="0.95"/>
-      <path d="M187.33333333333331 286.69828269371226V315" stroke="#070A14" stroke-opacity="0.35"/>
+      <path d="M204 251.00335131893624L234 266.0033513189362L234 315L204 300Z" fill="#9B8CFF" fill-opacity="0.42"/>
+      <path d="M264 251.00335131893624L234 266.0033513189362L234 315L264 300Z" fill="#9B8CFF" fill-opacity="0.22"/>
+      <path d="M234 236.00335131893624L264 251.00335131893624L234 266.0033513189362L204 251.00335131893624Z" fill="#9B8CFF" fill-opacity="0.95"/>
+      <path d="M234 266.0033513189362V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="187.33333333333331" y="245.69828269371226" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">13.6%</text>
-    <text x="187.33333333333331" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">TYPESCRIPT</text>
-    <ellipse cx="290.66666666666663" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
+    <text x="234" y="225.00335131893624" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">18.4%</text>
+    <text x="234" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">JAVASCRIPT</text>
+    <ellipse cx="384" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:0.56s">
-      <path d="M260.66666666666663 290L290.66666666666663 305L290.66666666666663 315L260.66666666666663 300Z" fill="#5CF2B0" fill-opacity="0.42"/>
-      <path d="M320.66666666666663 290L290.66666666666663 305L290.66666666666663 315L320.66666666666663 300Z" fill="#5CF2B0" fill-opacity="0.22"/>
-      <path d="M290.66666666666663 275L320.66666666666663 290L290.66666666666663 305L260.66666666666663 290Z" fill="#5CF2B0" fill-opacity="0.95"/>
-      <path d="M290.66666666666663 305V315" stroke="#070A14" stroke-opacity="0.35"/>
+      <path d="M354 255.40139791317273L384 270.40139791317273L384 315L354 300Z" fill="#5CF2B0" fill-opacity="0.42"/>
+      <path d="M414 255.40139791317273L384 270.40139791317273L384 315L414 300Z" fill="#5CF2B0" fill-opacity="0.22"/>
+      <path d="M384 240.40139791317273L414 255.40139791317273L384 270.40139791317273L354 255.40139791317273Z" fill="#5CF2B0" fill-opacity="0.95"/>
+      <path d="M384 270.40139791317273V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="290.66666666666663" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">4.0%</text>
-    <text x="290.66666666666663" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">JAVASCRIPT</text>
-    <ellipse cx="394" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
+    <text x="384" y="229.40139791317273" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">16.7%</text>
+    <text x="384" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">PYTHON</text>
+    <ellipse cx="534" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:0.84s">
-      <path d="M364 290L394 305L394 315L364 300Z" fill="#FFC266" fill-opacity="0.42"/>
-      <path d="M424 290L394 305L394 315L424 300Z" fill="#FFC266" fill-opacity="0.22"/>
-      <path d="M394 275L424 290L394 305L364 290Z" fill="#FFC266" fill-opacity="0.95"/>
-      <path d="M394 305V315" stroke="#070A14" stroke-opacity="0.35"/>
+      <path d="M504 290L534 305L534 315L504 300Z" fill="#FFC266" fill-opacity="0.42"/>
+      <path d="M564 290L534 305L534 315L564 300Z" fill="#FFC266" fill-opacity="0.22"/>
+      <path d="M534 275L564 290L534 305L504 290Z" fill="#FFC266" fill-opacity="0.95"/>
+      <path d="M534 305V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="394" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">0.1%</text>
-    <text x="394" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">TSQL</text>
-    <ellipse cx="497.3333333333333" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
+    <text x="534" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">0.6%</text>
+    <text x="534" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">TSQL</text>
+    <ellipse cx="684" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:1.12s">
-      <path d="M467.3333333333333 290L497.3333333333333 305L497.3333333333333 315L467.3333333333333 300Z" fill="#FF7AA8" fill-opacity="0.42"/>
-      <path d="M527.3333333333333 290L497.3333333333333 305L497.3333333333333 315L527.3333333333333 300Z" fill="#FF7AA8" fill-opacity="0.22"/>
-      <path d="M497.3333333333333 275L527.3333333333333 290L497.3333333333333 305L467.3333333333333 290Z" fill="#FF7AA8" fill-opacity="0.95"/>
-      <path d="M497.3333333333333 305V315" stroke="#070A14" stroke-opacity="0.35"/>
+      <path d="M654 290L684 305L684 315L654 300Z" fill="#FF7AA8" fill-opacity="0.42"/>
+      <path d="M714 290L684 305L684 315L714 300Z" fill="#FF7AA8" fill-opacity="0.22"/>
+      <path d="M684 275L714 290L684 305L654 290Z" fill="#FF7AA8" fill-opacity="0.95"/>
+      <path d="M684 305V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="497.3333333333333" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">0.1%</text>
-    <text x="497.3333333333333" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">JAVA</text>
-    <ellipse cx="600.6666666666666" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
-    <g class="bar" style="animation-delay:1.40s">
-      <path d="M570.6666666666666 290L600.6666666666666 305L600.6666666666666 315L570.6666666666666 300Z" fill="#98A2BE" fill-opacity="0.42"/>
-      <path d="M630.6666666666666 290L600.6666666666666 305L600.6666666666666 315L630.6666666666666 300Z" fill="#98A2BE" fill-opacity="0.22"/>
-      <path d="M600.6666666666666 275L630.6666666666666 290L600.6666666666666 305L570.6666666666666 290Z" fill="#98A2BE" fill-opacity="0.95"/>
-      <path d="M600.6666666666666 305V315" stroke="#070A14" stroke-opacity="0.35"/>
-    </g>
-    <text x="600.6666666666666" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">0.1%</text>
-    <text x="600.6666666666666" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">POWERSHELL</text>
-    <ellipse cx="704" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
-    <g class="bar" style="animation-delay:1.68s">
-      <path d="M674 290L704 305L704 315L674 300Z" fill="#58627F" fill-opacity="0.42"/>
-      <path d="M734 290L704 305L704 315L734 300Z" fill="#58627F" fill-opacity="0.22"/>
-      <path d="M704 275L734 290L704 305L674 290Z" fill="#58627F" fill-opacity="0.95"/>
-      <path d="M704 305V315" stroke="#070A14" stroke-opacity="0.35"/>
-    </g>
-    <text x="704" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">0.1%</text>
-    <text x="704" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">OTHER</text>
+    <text x="684" y="264" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">0.6%</text>
+    <text x="684" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">JAVA</text>
     <path d="M760 80V360" stroke="#EEF1FA" stroke-opacity="0.08"/>
     
     <g transform="translate(790 96)">
@@ -91,7 +73,7 @@
     
     <g transform="translate(790 176)">
       <text fill="#58627F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.6">PROGRAMMING LANGUAGES</text>
-      <text y="34" fill="#9B8CFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">08</text>
+      <text y="34" fill="#9B8CFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">05</text>
     </g>
     
     <g transform="translate(790 256)">
