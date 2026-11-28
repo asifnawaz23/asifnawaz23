@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
+<title id="t">Journey 2024 to 2026</title><desc id="d">Isometric staircase timeline: 2024 foundations with JS and TS CLI tools; 2025 first web apps with Flask; July 2026 spatial systems (PhoenixGrid); August 2026 shipped products (STREAMAI, FleetPulse, FlyRank); September 2026 applied AI (ScamShield, SafeX); November 2026 NASA Space Apps with the AgroShift AI climate engine.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A14"/><stop offset="1" stop-color="#0E1428"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5EE7FF"/><stop offset="1" stop-color="#9B8CFF"/></linearGradient>
+<radialGradient id="halo1" cx="0.78" cy="0.42" r="0.5"><stop stop-color="#9B8CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#9B8CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo2" cx="0.12" cy="0.95" r="0.55"><stop stop-color="#5EE7FF" stop-opacity="0.12"/><stop offset="1" stop-color="#5EE7FF" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#EEF1FA" fill-opacity="0.06"/></pattern>
+<clipPath id="clip"><rect x="2" y="2" width="1196" height="386" rx="18"/></clipPath>
+<style>
+.float{animation:float 6s ease-in-out infinite}
+.float2{animation:float 7.5s ease-in-out infinite reverse}
+.pulse{animation:pulse 2.8s ease-in-out infinite}
+.flow{stroke-dasharray:3 8;animation:flow 1.4s linear infinite}
+.glow{animation:glow 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-22}}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:.95}}
+@media (prefers-reduced-motion:reduce){.float,.float2,.pulse,.flow,.glow{animation:none!important}}
+</style>
+</defs>
+<rect x="2" y="2" width="1196" height="386" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+<rect width="1200" height="390" fill="url(#dots)"/>
+<rect width="1200" height="390" fill="url(#halo1)"/>
+<rect width="1200" height="390" fill="url(#halo2)"/>
+<text x="40" y="50" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="11" fill="#5EE7FF" font-weight="400" text-anchor="start" letter-spacing="2.4" >JOURNEY  /  2024 → 2026</text>
+<text x="1160" y="50" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" fill="#58627F" font-weight="400" text-anchor="end" letter-spacing="1.6" >EVERY STEP MAPS TO PUBLIC REPOSITORIES</text>
+<g><polygon points="48.2,297.7 110.0,333.4 110.0,313.0 48.2,277.3" fill="#1F2538" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="171.8,297.7 110.0,333.4 110.0,313.0 171.8,277.3" fill="#161926" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="110.0,241.6 171.8,277.3 110.0,313.0 48.2,277.3" fill="#3A4466" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1" fill-opacity="1"/></g>
+<text x="110.0" y="203.3" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#98A2BE" font-weight="700" text-anchor="middle" letter-spacing="1.6" >2024</text>
+<text x="110.0" y="223.3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#EEF1FA" font-weight="700" text-anchor="middle" letter-spacing="0" >Foundations</text>
+<text x="110.0" y="241.3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#98A2BE" font-weight="400" text-anchor="middle" letter-spacing="0" >JS / TS command-line tools</text>
+<g><polygon points="210.1,297.7 271.9,333.4 271.9,291.9 210.1,256.2" fill="#21314D" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="333.8,297.7 271.9,333.4 271.9,291.9 333.8,256.2" fill="#172235" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="271.9,220.5 333.8,256.2 271.9,291.9 210.1,256.2" fill="#3D5A8C" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1" fill-opacity="1"/></g>
+<text x="271.94675050769" y="182.21999999999997" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#98A2BE" font-weight="700" text-anchor="middle" letter-spacing="1.6" >2025</text>
+<text x="271.94675050769" y="202.21999999999997" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#EEF1FA" font-weight="700" text-anchor="middle" letter-spacing="0" >First web apps</text>
+<text x="271.94675050769" y="220.21999999999997" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#98A2BE" font-weight="400" text-anchor="middle" letter-spacing="0" >Flask, templates, web UIs</text>
+<g><polygon points="372.1,297.7 433.9,333.4 433.9,270.8 372.1,235.1" fill="#224565" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="495.7,297.7 433.9,333.4 433.9,270.8 495.7,235.1" fill="#173045" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="433.9,199.4 495.7,235.1 433.9,270.8 372.1,235.1" fill="#3F7FB8" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1" fill-opacity="1"/></g>
+<text x="433.8935010153801" y="161.14" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#98A2BE" font-weight="700" text-anchor="middle" letter-spacing="1.6" >JUL 2026</text>
+<text x="433.8935010153801" y="181.14" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#EEF1FA" font-weight="700" text-anchor="middle" letter-spacing="0" >Spatial systems</text>
+<text x="433.8935010153801" y="199.14" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#98A2BE" font-weight="400" text-anchor="middle" letter-spacing="0" >PhoenixGrid · Leaflet · MSSQL</text>
+<g><polygon points="534.0,297.7 595.8,333.4 595.8,249.8 534.0,214.1" fill="#337F8C" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="657.7,297.7 595.8,333.4 595.8,249.8 657.7,214.1" fill="#235760" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="595.8,178.4 657.7,214.1 595.8,249.8 534.0,214.1" fill="#5EE7FF" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1" fill-opacity="1"/></g>
+<text x="595.8402515230702" y="140.06" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#5EE7FF" font-weight="700" text-anchor="middle" letter-spacing="1.6" >AUG 2026</text>
+<text x="595.8402515230702" y="160.06" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#EEF1FA" font-weight="700" text-anchor="middle" letter-spacing="0" >Shipped products</text>
+<text x="595.8402515230702" y="178.06" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#98A2BE" font-weight="400" text-anchor="middle" letter-spacing="0" >STREAMAI · FleetPulse · FlyRank</text>
+<g><polygon points="696.0,297.7 757.8,333.4 757.8,228.7 696.0,193.0" fill="#554D8C" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="819.6,297.7 757.8,333.4 757.8,228.7 819.6,193.0" fill="#3A3560" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="757.8,157.3 819.6,193.0 757.8,228.7 696.0,193.0" fill="#9B8CFF" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1" fill-opacity="1"/></g>
+<text x="757.7870020307602" y="118.98000000000005" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#9B8CFF" font-weight="700" text-anchor="middle" letter-spacing="1.6" >SEP 2026</text>
+<text x="757.7870020307602" y="138.98000000000005" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#EEF1FA" font-weight="700" text-anchor="middle" letter-spacing="0" >Applied AI</text>
+<text x="757.7870020307602" y="156.98000000000005" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#98A2BE" font-weight="400" text-anchor="middle" letter-spacing="0" >ScamShield · SafeX ML work</text>
+<g class="glow"><polygon points="857.9,297.7 919.7,333.4 919.7,207.6 857.9,171.9" fill="#328560" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="981.6,297.7 919.7,333.4 919.7,207.6 981.6,171.9" fill="#225B42" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1"/><polygon points="919.7,136.2 981.6,171.9 919.7,207.6 857.9,171.9" fill="#5CF2B0" stroke="#EEF1FA" stroke-opacity="0.2" stroke-width="1" fill-opacity="1"/></g>
+<text x="919.7337525384502" y="97.90000000000003" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#5CF2B0" font-weight="700" text-anchor="middle" letter-spacing="1.6" >NOV 2026</text>
+<text x="919.7337525384502" y="117.90000000000003" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#EEF1FA" font-weight="700" text-anchor="middle" letter-spacing="0" >NASA Space Apps</text>
+<text x="919.7337525384502" y="135.90000000000003" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#98A2BE" font-weight="400" text-anchor="middle" letter-spacing="0" >AgroShift AI climate engine</text>
+<path class="flow" d="M110 277 L272 256 L434 235 L596 214 L758 193 L920 172" fill="none" stroke="#EEF1FA" stroke-opacity="0.5" stroke-width="1.5"/>
+<circle cx="110" cy="277" r="4" fill="#EEF1FA"/>
+<circle cx="272" cy="256" r="4" fill="#EEF1FA"/>
+<circle cx="434" cy="235" r="4" fill="#EEF1FA"/>
+<circle cx="596" cy="214" r="4" fill="#EEF1FA"/>
+<circle cx="758" cy="193" r="4" fill="#EEF1FA"/>
+<circle cx="920" cy="172" r="4" fill="#EEF1FA"/>
+<circle cx="920" cy="172" r="10" fill="none" stroke="#5CF2B0" class="pulse"/>
+</g>
+<rect x="2" y="2" width="1196" height="386" rx="18" fill="none" stroke="url(#ink)" stroke-opacity="0.45"/>
+</svg>

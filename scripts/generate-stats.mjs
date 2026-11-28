@@ -10,8 +10,10 @@ const ACTIVITY_OUTPUT = new URL('../assets/activity-3d.svg', import.meta.url);
 
 // Markup, styling, and notebook output inflate byte counts without reflecting authored logic.
 const EXCLUDED = new Set(['HTML', 'CSS', 'SCSS', 'Jupyter Notebook', 'Batchfile', 'Procfile', 'Dockerfile']);
+// Team repositories: most of their code was written by teammates, so it is left out of a personal chart.
+const TEAM_REPOS = new Set(['nasa_agroshift_ai']);
 const VENDOR_DIRS = new Set(['venv', '.venv', 'env', 'node_modules', 'site-packages']);
-const PALETTE = ['#B8FF5A', '#6CE5E8', '#E9ECE4', '#8FB35C', '#3FA7AA', '#9AA09A', '#5C625D'];
+const PALETTE = ['#5EE7FF', '#9B8CFF', '#5CF2B0', '#FFC266', '#FF7AA8', '#98A2BE', '#58627F'];
 
 const headers = { 'User-Agent': `${USER}-profile-stats`, Accept: 'application/vnd.github+json' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -26,7 +28,7 @@ const escapeXml = (s) => String(s).replace(/[<>&"']/g, (c) => ({ '<': '&lt;', '>
 
 async function collect() {
   const repos = (await api(`/users/${USER}/repos?per_page=100&type=owner`))
-    .filter((r) => !r.fork && r.size > 0 && r.name.toLowerCase() !== USER);
+    .filter((r) => !r.fork && r.size > 0 && r.name.toLowerCase() !== USER && !TEAM_REPOS.has(r.name.toLowerCase()));
 
   const totals = new Map();
   for (const repo of repos) {
@@ -72,7 +74,7 @@ function isoBar(cx, baseY, height, color, index) {
       <path d="${left}" fill="${color}" fill-opacity="0.42"/>
       <path d="${right}" fill="${color}" fill-opacity="0.22"/>
       <path d="${top}" fill="${color}" fill-opacity="0.95"/>
-      <path d="M${cx} ${ty + b}V${baseY + b}" stroke="#050505" stroke-opacity="0.35"/>
+      <path d="M${cx} ${ty + b}V${baseY + b}" stroke="#070A14" stroke-opacity="0.35"/>
     </g>`;
 }
 
@@ -89,13 +91,13 @@ function render(data) {
     const h = Math.max(10, (lang.share / maxShare) * maxH);
     const color = PALETTE[i % PALETTE.length];
     return `${isoBar(cx, baseY, h, color, i)}
-    <text x="${cx}" y="${baseY - h - 26}" text-anchor="middle" fill="#F2F3ED" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">${lang.share.toFixed(1)}%</text>
-    <text x="${cx}" y="${baseY + 46}" text-anchor="middle" fill="#9AA09A" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">${escapeXml(lang.name.toUpperCase())}</text>`;
+    <text x="${cx}" y="${baseY - h - 26}" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">${lang.share.toFixed(1)}%</text>
+    <text x="${cx}" y="${baseY + 46}" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">${escapeXml(lang.name.toUpperCase())}</text>`;
   }).join('');
 
   const kpi = (y, label, value, accent) => `
     <g transform="translate(790 ${y})">
-      <text fill="#5F655F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.6">${label}</text>
+      <text fill="#58627F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.6">${label}</text>
       <text y="34" fill="${accent}" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">${escapeXml(value)}</text>
     </g>`;
 
@@ -103,8 +105,8 @@ function render(data) {
   <title id="title">Code composition across original public repositories</title>
   <desc id="desc">Isometric bar chart of programming language share by code volume, generated from the GitHub API on ${data.generated}.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070807"/><stop offset="1" stop-color="#0E110F"/></linearGradient>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#F2F3ED" stroke-opacity="0.03"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A14"/><stop offset="1" stop-color="#0E1428"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#EEF1FA" stroke-opacity="0.03"/></pattern>
     <clipPath id="frame"><rect x="8" y="8" width="1184" height="384" rx="14"/></clipPath>
     <style>
       .bar{animation:breathe 4.5s ease-in-out infinite}.scan{animation:scan 8s linear infinite}.pulse{animation:pulse 2.6s ease-in-out infinite}
@@ -112,21 +114,20 @@ function render(data) {
       @media(prefers-reduced-motion:reduce){.bar,.scan,.pulse{animation:none!important}}
     </style>
   </defs>
-  <rect x="8" y="8" width="1184" height="384" rx="14" fill="url(#bg)" stroke="#F2F3ED" stroke-opacity="0.16"/>
+  <rect x="8" y="8" width="1184" height="384" rx="14" fill="url(#bg)" stroke="#EEF1FA" stroke-opacity="0.16"/>
   <g clip-path="url(#frame)">
     <rect x="8" y="8" width="1184" height="384" fill="url(#grid)"/>
-    <rect class="scan" x="20" y="60" width="120" height="300" fill="#B8FF5A" opacity="0.05"/>
-    <text x="34" y="42" fill="#B8FF5A" font-family="Consolas, monospace" font-size="11" letter-spacing="2">CODE COMPOSITION / LIVE GITHUB DATA</text>
-    <text x="1166" y="42" text-anchor="end" fill="#5F655F" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">GENERATED ${data.generated}</text>
-    <path d="M34 58H1166" stroke="#F2F3ED" stroke-opacity="0.1"/>
-    <path d="M34 ${baseY + 15}H730" stroke="#F2F3ED" stroke-opacity="0.08"/>
+    <text x="34" y="42" fill="#5EE7FF" font-family="Consolas, monospace" font-size="11" letter-spacing="2">CODE COMPOSITION / LIVE GITHUB DATA</text>
+    <text x="1166" y="42" text-anchor="end" fill="#58627F" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">GENERATED ${data.generated}</text>
+    <path d="M34 58H1166" stroke="#EEF1FA" stroke-opacity="0.1"/>
+    <path d="M34 ${baseY + 15}H730" stroke="#EEF1FA" stroke-opacity="0.08"/>
     ${bars}
-    <path d="M760 80V360" stroke="#F2F3ED" stroke-opacity="0.08"/>
-    ${kpi(96, 'ORIGINAL PUBLIC REPOS', String(data.repoCount).padStart(2, '0'), '#F2F3ED')}
-    ${kpi(176, 'PROGRAMMING LANGUAGES', String(data.languageCount).padStart(2, '0'), '#6CE5E8')}
-    ${kpi(256, 'LATEST PUSH', data.lastPush, '#B8FF5A')}
-    <circle class="pulse" cx="1150" cy="300" r="4" fill="#B8FF5A"/>
-    <text x="790" y="356" fill="#5F655F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.1">SHARE BY BYTES · EXCLUDES MARKUP, STYLES &amp; NOTEBOOKS</text>
+    <path d="M760 80V360" stroke="#EEF1FA" stroke-opacity="0.08"/>
+    ${kpi(96, 'ORIGINAL PUBLIC REPOS', String(data.repoCount).padStart(2, '0'), '#EEF1FA')}
+    ${kpi(176, 'PROGRAMMING LANGUAGES', String(data.languageCount).padStart(2, '0'), '#9B8CFF')}
+    ${kpi(256, 'LATEST PUSH', data.lastPush, '#5EE7FF')}
+    <circle class="pulse" cx="1150" cy="300" r="4" fill="#5EE7FF"/>
+    <text x="790" y="356" fill="#58627F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.1">SHARE BY BYTES · EXCLUDES MARKUP, STYLES &amp; NOTEBOOKS</text>
   </g>
 </svg>
 `;
@@ -202,7 +203,7 @@ function shade(hex, factor) {
   return `rgb(${channel(16)},${channel(8)},${channel(0)})`;
 }
 
-const LEVEL_COLORS = ['#1A1F1B', '#3E5F22', '#5E8A31', '#8BC34A', '#B8FF5A'];
+const LEVEL_COLORS = ['#161C30', '#24456E', '#2F74A6', '#41B4DB', '#5EE7FF'];
 
 function renderActivity(act) {
   // Dimetric projection: weeks run to the right, weekdays run toward the viewer.
@@ -262,7 +263,7 @@ function renderActivity(act) {
   if (lastActive) {
     const h = 8 + Math.pow(lastActive.count / maxCount, 0.7) * maxH;
     const [mx, my] = p(lastActive.week + 0.5, lastActive.dow + 0.5, h);
-    marker = `<circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="9" fill="none" stroke="#B8FF5A" class="ping"/>`;
+    marker = `<circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="9" fill="none" stroke="#5EE7FF" class="ping"/>`;
   }
 
   // Monthly 3D bars in the side panel.
@@ -275,20 +276,20 @@ function renderActivity(act) {
     const b = 4.5;
     const h = m.count > 0 ? 6 + (m.count / monthMax) * barMax : 0;
     const ty = baseY - h;
-    const color = m.count === monthMax && m.count > 0 ? '#B8FF5A' : m.count > 0 ? '#6F9E35' : '#2A302B';
+    const color = m.count === monthMax && m.count > 0 ? '#5EE7FF' : m.count > 0 ? '#3F8FC4' : '#1C2340';
     const topFace = `M${cx} ${ty - b}L${cx + a} ${ty}L${cx} ${ty + b}L${cx - a} ${ty}Z`;
-    const label = `<text x="${cx}" y="${baseY + 24}" text-anchor="middle" fill="#6F756F" font-size="8">${m.label}</text>`;
+    const label = `<text x="${cx}" y="${baseY + 24}" text-anchor="middle" fill="#98A2BE" font-size="8">${m.label}</text>`;
     if (h === 0) return `<path d="${topFace}" fill="${color}"/>${label}`;
     const left = `M${cx - a} ${ty}L${cx} ${ty + b}L${cx} ${baseY + b}L${cx - a} ${baseY}Z`;
     const right = `M${cx + a} ${ty}L${cx} ${ty + b}L${cx} ${baseY + b}L${cx + a} ${baseY}Z`;
     return `<g class="bar" style="animation-delay:${(i * 0.08).toFixed(2)}s">
       <path d="${left}" fill="${shade(color, 0.5)}"/><path d="${right}" fill="${shade(color, 0.32)}"/><path d="${topFace}" fill="${color}"/>
     </g>
-    <text x="${cx}" y="${(ty - b - 6).toFixed(1)}" text-anchor="middle" fill="#E9ECE4" font-size="9" font-family="Segoe UI, Arial, sans-serif" font-weight="600">${m.count}</text>${label}`;
+    <text x="${cx}" y="${(ty - b - 6).toFixed(1)}" text-anchor="middle" fill="#EEF1FA" font-size="9" font-family="Segoe UI, Arial, sans-serif" font-weight="600">${m.count}</text>${label}`;
   }).join('\n    ');
 
   const kpi = (x, y, label, value, accent) => `<g transform="translate(${x} ${y})">
-      <text fill="#5F655F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.4">${label}</text>
+      <text fill="#58627F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.4">${label}</text>
       <text y="30" fill="${accent}" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600">${escapeXml(value)}</text>
     </g>`;
 
@@ -296,8 +297,8 @@ function renderActivity(act) {
   <title id="title">Contribution activity, last 12 months</title>
   <desc id="desc">3D skyline of daily GitHub contributions, one tower per day, with a monthly bar chart. ${act.total} contributions on ${act.activeDays} active days; longest streak ${act.longest} days. Generated ${act.generated}.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070807"/><stop offset="1" stop-color="#0E110F"/></linearGradient>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#F2F3ED" stroke-opacity="0.03"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A14"/><stop offset="1" stop-color="#0E1428"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#EEF1FA" stroke-opacity="0.03"/></pattern>
     <clipPath id="frame"><rect x="8" y="8" width="1184" height="464" rx="14"/></clipPath>
     <style>
       .tower,.bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
@@ -309,32 +310,31 @@ function renderActivity(act) {
       @media(prefers-reduced-motion:reduce){.tower,.bar,.ping,.scan{animation:none!important}}
     </style>
   </defs>
-  <rect x="8" y="8" width="1184" height="464" rx="14" fill="url(#bg)" stroke="#F2F3ED" stroke-opacity="0.16"/>
+  <rect x="8" y="8" width="1184" height="464" rx="14" fill="url(#bg)" stroke="#EEF1FA" stroke-opacity="0.16"/>
   <g clip-path="url(#frame)">
     <rect x="8" y="8" width="1184" height="464" fill="url(#grid)"/>
-    <rect class="scan" x="20" y="60" width="140" height="380" fill="#B8FF5A" opacity="0.04"/>
-    <text x="34" y="34" fill="#B8FF5A" font-family="Consolas, monospace" font-size="11" letter-spacing="2">CONTRIBUTION SKYLINE / LAST 12 MONTHS</text>
-    <text x="1166" y="34" text-anchor="end" fill="#5F655F" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">GENERATED ${act.generated}</text>
-    <path d="M34 46H1166" stroke="#F2F3ED" stroke-opacity="0.1"/>
+    <text x="34" y="34" fill="#5EE7FF" font-family="Consolas, monospace" font-size="11" letter-spacing="2">CONTRIBUTION SKYLINE / LAST 12 MONTHS</text>
+    <text x="1166" y="34" text-anchor="end" fill="#58627F" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">GENERATED ${act.generated}</text>
+    <path d="M34 46H1166" stroke="#EEF1FA" stroke-opacity="0.1"/>
 
     ${tiles}
     ${marker}
-    <g fill="#6F756F" font-family="Consolas, monospace" font-size="9" letter-spacing="1">
+    <g fill="#98A2BE" font-family="Consolas, monospace" font-size="9" letter-spacing="1">
       ${monthLabels.join('\n      ')}
     </g>
 
-    <path d="M846 64V452" stroke="#F2F3ED" stroke-opacity="0.08"/>
-    ${kpi(872, 80, 'CONTRIBUTIONS', String(act.total), '#F2F3ED')}
-    ${kpi(1026, 80, 'ACTIVE DAYS', String(act.activeDays), '#6CE5E8')}
-    ${kpi(872, 150, 'LONGEST STREAK', `${act.longest} day${act.longest === 1 ? '' : 's'}`, '#B8FF5A')}
-    ${kpi(1026, 150, 'BUSIEST MONTH', act.busiest, '#E9ECE4')}
-    <text x="872" y="236" fill="#D8DAD4" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5">MONTHLY CONTRIBUTIONS</text>
-    <path d="M868 ${baseY + 5}H1170" stroke="#F2F3ED" stroke-opacity="0.08"/>
+    <path d="M846 64V452" stroke="#EEF1FA" stroke-opacity="0.08"/>
+    ${kpi(872, 80, 'CONTRIBUTIONS', String(act.total), '#EEF1FA')}
+    ${kpi(1026, 80, 'ACTIVE DAYS', String(act.activeDays), '#9B8CFF')}
+    ${kpi(872, 150, 'LONGEST STREAK', `${act.longest} day${act.longest === 1 ? '' : 's'}`, '#5EE7FF')}
+    ${kpi(1026, 150, 'BUSIEST MONTH', act.busiest, '#EEF1FA')}
+    <text x="872" y="236" fill="#C9D0E3" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5">MONTHLY CONTRIBUTIONS</text>
+    <path d="M868 ${baseY + 5}H1170" stroke="#EEF1FA" stroke-opacity="0.08"/>
     <g font-family="Consolas, monospace">
     ${bars}
     </g>
 
-    <text x="34" y="458" fill="#5F655F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.1">EACH TOWER = ONE DAY · HEIGHT = CONTRIBUTIONS · SOURCE: PUBLIC GITHUB CONTRIBUTION CALENDAR</text>
+    <text x="34" y="458" fill="#58627F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.1">EACH TOWER = ONE DAY · HEIGHT = CONTRIBUTIONS · SOURCE: PUBLIC GITHUB CONTRIBUTION CALENDAR</text>
   </g>
 </svg>
 `;

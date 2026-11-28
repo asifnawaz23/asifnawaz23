@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="280" viewBox="0 0 580 280" role="img" aria-labelledby="t d">
+<title id="t">FleetPulse</title><desc id="d">FleetPulse project card: live fleet tracking with Socket.IO and MapLibre.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A14"/><stop offset="1" stop-color="#0E1428"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFC266"/><stop offset="1" stop-color="#FF7AA8"/></linearGradient>
+<radialGradient id="halo1" cx="0.78" cy="0.42" r="0.5"><stop stop-color="#FF7AA8" stop-opacity="0.22"/><stop offset="1" stop-color="#FF7AA8" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo2" cx="0.12" cy="0.95" r="0.55"><stop stop-color="#FFC266" stop-opacity="0.12"/><stop offset="1" stop-color="#FFC266" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#EEF1FA" fill-opacity="0.06"/></pattern>
+<clipPath id="clip"><rect x="2" y="2" width="576" height="276" rx="18"/></clipPath>
+<style>
+.float{animation:float 6s ease-in-out infinite}
+.float2{animation:float 7.5s ease-in-out infinite reverse}
+.pulse{animation:pulse 2.8s ease-in-out infinite}
+.flow{stroke-dasharray:3 8;animation:flow 1.4s linear infinite}
+.glow{animation:glow 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-22}}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:.95}}
+@media (prefers-reduced-motion:reduce){.float,.float2,.pulse,.flow,.glow{animation:none!important}}
+</style>
+</defs>
+<rect x="2" y="2" width="576" height="276" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+<rect width="580" height="280" fill="url(#dots)"/>
+<rect width="580" height="280" fill="url(#halo1)"/>
+<rect width="580" height="280" fill="url(#halo2)"/>
+<text x="28" y="42" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#FFC266" font-weight="400" text-anchor="start" letter-spacing="2" >04  /  REAL-TIME SYSTEMS</text>
+<text x="28" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#EEF1FA" font-weight="700" text-anchor="start" letter-spacing="0" >FleetPulse</text>
+<text x="28" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#98A2BE" font-weight="400" text-anchor="start" letter-spacing="0" >Live fleet tracking and operations</text>
+<text x="28" y="176" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" fill="#58627F" font-weight="400" text-anchor="start" letter-spacing="1.2" >REACT 19 · SOCKET.IO · MAPLIBRE · SQLITE</text>
+<circle cx="34" cy="232" r="4.5" fill="#FFC266" class="pulse"/>
+<text x="48" y="236.5" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#EEF1FA" font-weight="400" text-anchor="start" letter-spacing="1.4" >WEBSOCKETS · JWT ROLES</text>
+<g><polygon points="327.4,185.2 440.0,250.2 440.0,245.0 327.4,180.0" fill="#0B0F1C" stroke="#FFC266" stroke-opacity="0.5" stroke-width="1"/><polygon points="552.6,185.2 440.0,250.2 440.0,245.0 552.6,180.0" fill="#070A13" stroke="#FFC266" stroke-opacity="0.5" stroke-width="1"/><polygon points="440.0,115.0 552.6,180.0 440.0,245.0 327.4,180.0" fill="#151C33" stroke="#FFC266" stroke-opacity="0.5" stroke-width="1" fill-opacity="1"/></g><line x1="474" y1="134" x2="361" y2="200" stroke="#58627F" stroke-width="5"/><line x1="384" y1="148" x2="496" y2="212" stroke="#58627F" stroke-width="5"/><line x1="519" y1="160" x2="406" y2="226" stroke="#58627F" stroke-width="5"/><g><polygon points="401.7,139.7 419.7,150.1 419.7,126.7 401.7,116.3" fill="#171D30" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="458.0,128.0 419.7,150.1 419.7,126.7 458.0,104.6" fill="#0F1421" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="440.0,94.2 458.0,104.6 419.7,126.7 401.7,116.3" fill="#2A3558" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1" fill-opacity="1"/></g><g><polygon points="446.8,165.7 464.8,176.1 464.8,139.7 446.8,129.3" fill="#171D30" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="503.0,154.0 464.8,176.1 464.8,139.7 503.0,117.6" fill="#0F1421" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="485.0,107.2 503.0,117.6 464.8,139.7 446.8,129.3" fill="#2A3558" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1" fill-opacity="1"/></g><g><polygon points="491.8,191.7 509.8,202.1 509.8,183.9 491.8,173.5" fill="#171D30" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="548.1,180.0 509.8,202.1 509.8,183.9 548.1,161.8" fill="#0F1421" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="530.1,151.4 548.1,161.8 509.8,183.9 491.8,173.5" fill="#2A3558" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1" fill-opacity="1"/></g><g><polygon points="334.2,178.7 352.2,189.1 352.2,160.5 334.2,150.1" fill="#171D30" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="390.5,167.0 352.2,189.1 352.2,160.5 390.5,138.4" fill="#0F1421" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="372.5,128.0 390.5,138.4 352.2,160.5 334.2,150.1" fill="#2A3558" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1" fill-opacity="1"/></g><g><polygon points="379.2,204.7 397.2,215.1 397.2,199.5 379.2,189.1" fill="#171D30" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="435.5,193.0 397.2,215.1 397.2,199.5 435.5,177.4" fill="#0F1421" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="417.5,167.0 435.5,177.4 397.2,199.5 379.2,189.1" fill="#2A3558" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1" fill-opacity="1"/></g><g><polygon points="424.2,230.7 442.3,241.1 442.3,199.5 424.2,189.1" fill="#171D30" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="480.5,219.0 442.3,241.1 442.3,199.5 480.5,177.4" fill="#0F1421" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1"/><polygon points="462.5,167.0 480.5,177.4 442.3,199.5 424.2,189.1" fill="#2A3558" stroke="#5EE7FF" stroke-opacity="0.25" stroke-width="1" fill-opacity="1"/></g><circle r="6" fill="#FFC266" filter="url(#glow)"><animateMotion dur="4s" repeatCount="indefinite" path="M469 133 L366 193"/></circle><circle r="6" fill="#5EE7FF" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M492 206 L388 146"/></circle><g class="float"><path d="M463 189 c-12 -15 -17 -22 -17 -30 a17 17 0 0 1 34 0 c0 8 -5 15 -17 30z" fill="#FFC266" stroke="#070A14" stroke-width="2"/><circle cx="463" cy="157" r="6" fill="#070A14"/></g>
+</g>
+<rect x="2" y="2" width="576" height="276" rx="18" fill="none" stroke="url(#ink)" stroke-opacity="0.45"/>
+</svg>
