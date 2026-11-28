@@ -40,6 +40,12 @@ async function collect() {
       continue;
     }
     const langs = await api(`/repos/${USER}/${repo.name}/languages`);
+    // More than 2 MB of a single language means vendored or generated code (GitHub can keep counting
+    // a deleted venv for a while), not hand-written source, so the repo is skipped.
+    if (Object.values(langs).some((bytes) => bytes > 2_000_000)) {
+      console.log(`  skipped ${repo.name}: language stats look vendored`);
+      continue;
+    }
     for (const [lang, bytes] of Object.entries(langs)) {
       if (!EXCLUDED.has(lang)) totals.set(lang, (totals.get(lang) ?? 0) + bytes);
     }
