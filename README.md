@@ -40,7 +40,7 @@ I'm a Software Engineering student at **SSUET** who ships whole products: React 
 </p>
 <p align="center">
   <a href="https://github.com/asifnawaz23/safex-ai-ml-internship/tree/main/WEEK%203/DentalSense-AI"><img src="./assets/card-dentalsense.svg" width="49%" alt="DentalSense AI: clinic feedback intelligence with local DistilBERT inference." /></a>
-  <a href="https://github.com/asifnawaz23/-Decodelabs/tree/main/week%203%20proj"><img src="./assets/card-fleetpulse.svg" width="49%" alt="FleetPulse: live fleet tracking with Socket.IO and MapLibre." /></a>
+  <a href="https://github.com/asifnawaz23/decodelabs-fullstack/tree/main/week%203%20proj"><img src="./assets/card-fleetpulse.svg" width="49%" alt="FleetPulse: live fleet tracking with Socket.IO and MapLibre." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/asifnawaz23/Stream-ai-ChatBot"><img src="./assets/card-streamai.svg" width="49%" alt="STREAMAI: real-time streaming chat across multiple AI models. Live." /></a>
@@ -106,7 +106,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>04 · FleetPulse</b> &nbsp;·&nbsp; <a href="https://github.com/asifnawaz23/-Decodelabs/tree/main/week%203%20proj">Source ↗</a></summary>
+<summary><b>04 · FleetPulse</b> &nbsp;·&nbsp; <a href="https://github.com/asifnawaz23/decodelabs-fullstack/tree/main/week%203%20proj">Source ↗</a></summary>
 <br/>
 
 Real-time fleet management: live vehicle tracking, trips, fuel, maintenance and alerts, with separate admin and driver portals.
@@ -132,7 +132,7 @@ A deployed Next.js platform with a WebGL hero, a JWT-protected admin CMS, and Pr
 
 </details>
 
-<sub>Also: <a href="https://github.com/asifnawaz23/-Decodelabs/tree/main/Week%202%20proj"><b>Nexora Inventory</b></a> (React + Express REST inventory system with a 3D dashboard) · <a href="https://github.com/asifnawaz23/PhoenixGrid"><b>PhoenixGrid</b></a> (emergency-response platform with Leaflet incident mapping and MSSQL) · <a href="https://github.com/asifnawaz23/Flyrank-AI-Internship"><b>Accessible UI primitives</b></a> (Modal, Tabs, Disclosure to WAI-ARIA APG)</sub>
+<sub>Also: <a href="https://github.com/asifnawaz23/decodelabs-fullstack/tree/main/Week%202%20proj"><b>Nexora Inventory</b></a> (React + Express REST inventory system with a 3D dashboard) · <a href="https://github.com/asifnawaz23/PhoenixGrid"><b>PhoenixGrid</b></a> (emergency-response platform with Leaflet incident mapping and MSSQL) · <a href="https://github.com/asifnawaz23/Flyrank-AI-Internship"><b>Accessible UI primitives</b></a> (Modal, Tabs, Disclosure to WAI-ARIA APG)</sub>
 
 ## ◆ Experience
 
