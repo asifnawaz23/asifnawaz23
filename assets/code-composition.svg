@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
   <title id="title">Code composition across original public repositories</title>
-  <desc id="desc">Isometric bar chart of programming language share by code volume, generated from the GitHub API on 2026-11-28.</desc>
+  <desc id="desc">Isometric bar chart of programming language share by code volume, generated from the GitHub API on 2026-11-30.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A14"/><stop offset="1" stop-color="#0E1428"/></linearGradient>
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#EEF1FA" stroke-opacity="0.03"/></pattern>
@@ -15,7 +15,7 @@
   <g clip-path="url(#frame)">
     <rect x="8" y="8" width="1184" height="384" fill="url(#grid)"/>
     <text x="34" y="42" fill="#5EE7FF" font-family="Consolas, monospace" font-size="11" letter-spacing="2">CODE COMPOSITION / LIVE GITHUB DATA</text>
-    <text x="1166" y="42" text-anchor="end" fill="#58627F" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">GENERATED 2026-11-28</text>
+    <text x="1166" y="42" text-anchor="end" fill="#58627F" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">GENERATED 2026-11-30</text>
     <path d="M34 58H1166" stroke="#EEF1FA" stroke-opacity="0.1"/>
     <path d="M34 315H730" stroke="#EEF1FA" stroke-opacity="0.08"/>
     
@@ -30,21 +30,21 @@
     <text x="84" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">TYPESCRIPT</text>
     <ellipse cx="234" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:0.28s">
-      <path d="M204 251.00335131893624L234 266.0033513189362L234 315L204 300Z" fill="#9B8CFF" fill-opacity="0.42"/>
-      <path d="M264 251.00335131893624L234 266.0033513189362L234 315L264 300Z" fill="#9B8CFF" fill-opacity="0.22"/>
-      <path d="M234 236.00335131893624L264 251.00335131893624L234 266.0033513189362L204 251.00335131893624Z" fill="#9B8CFF" fill-opacity="0.95"/>
-      <path d="M234 266.0033513189362V315" stroke="#070A14" stroke-opacity="0.35"/>
+      <path d="M204 251.14856383821396L234 266.14856383821393L234 315L204 300Z" fill="#9B8CFF" fill-opacity="0.42"/>
+      <path d="M264 251.14856383821396L234 266.14856383821393L234 315L264 300Z" fill="#9B8CFF" fill-opacity="0.22"/>
+      <path d="M234 236.14856383821396L264 251.14856383821396L234 266.14856383821393L204 251.14856383821396Z" fill="#9B8CFF" fill-opacity="0.95"/>
+      <path d="M234 266.14856383821393V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="234" y="225.00335131893624" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">18.4%</text>
+    <text x="234" y="225.14856383821396" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">18.3%</text>
     <text x="234" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">JAVASCRIPT</text>
     <ellipse cx="384" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:0.56s">
-      <path d="M354 255.40139791317273L384 270.40139791317273L384 315L354 300Z" fill="#5CF2B0" fill-opacity="0.42"/>
-      <path d="M414 255.40139791317273L384 270.40139791317273L384 315L414 300Z" fill="#5CF2B0" fill-opacity="0.22"/>
-      <path d="M384 240.40139791317273L414 255.40139791317273L384 270.40139791317273L354 255.40139791317273Z" fill="#5CF2B0" fill-opacity="0.95"/>
-      <path d="M384 270.40139791317273V315" stroke="#070A14" stroke-opacity="0.35"/>
+      <path d="M354 255.38807443424852L384 270.38807443424855L384 315L354 300Z" fill="#5CF2B0" fill-opacity="0.42"/>
+      <path d="M414 255.38807443424852L384 270.38807443424855L384 315L414 300Z" fill="#5CF2B0" fill-opacity="0.22"/>
+      <path d="M384 240.38807443424852L414 255.38807443424852L384 270.38807443424855L354 255.38807443424852Z" fill="#5CF2B0" fill-opacity="0.95"/>
+      <path d="M384 270.38807443424855V315" stroke="#070A14" stroke-opacity="0.35"/>
     </g>
-    <text x="384" y="229.40139791317273" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">16.7%</text>
+    <text x="384" y="229.38807443424852" text-anchor="middle" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">16.7%</text>
     <text x="384" y="346" text-anchor="middle" fill="#98A2BE" font-family="Consolas, monospace" font-size="10" letter-spacing="0.6">PYTHON</text>
     <ellipse cx="534" cy="319" rx="40" ry="8" fill="#000" opacity="0.65"/>
     <g class="bar" style="animation-delay:0.84s">
@@ -68,7 +68,7 @@
     
     <g transform="translate(790 96)">
       <text fill="#58627F" font-family="Consolas, monospace" font-size="9" letter-spacing="1.6">ORIGINAL PUBLIC REPOS</text>
-      <text y="34" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">14</text>
+      <text y="34" fill="#EEF1FA" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">13</text>
     </g>
     
     <g transform="translate(790 176)">
